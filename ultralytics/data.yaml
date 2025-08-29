@@ -1,0 +1,7 @@
+path: /content/drive/MyDrive/Fly_Vs_Mosquito/ultralytics/dataset
+
+train: images/train
+val: images/val
+
+nc: 2
+names: ['Fly', 'Mosquito']
